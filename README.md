@@ -8,9 +8,9 @@ A collection of modern UI components and mini projects built using **React**, **
 
 Add your project screenshot inside the **public** folder.
 
-```md
+
 ![Project Screenshot](public/output.png)
-```
+
 
 ---
 
